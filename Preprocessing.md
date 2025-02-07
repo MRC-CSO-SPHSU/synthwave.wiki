@@ -2,6 +2,10 @@ Unfortunately, the raw data is always incomplete. There are multiple ways to dea
 
 # Convert original data
 
+## Setup
+The recommended way to set up a working environment and get it running is to clone the repository and open it in PyCharm. The first time you do this your IDE throws a warning that there is no interpreter for this project and provides instructions how to install it - use the miniconda option. Once the interpreter is there and working, you can install all required dependencies - the IDE is smart, it detects what is needed and asks you to install everything. Finally, open the terminal within the IDE and run `pip install -e .`; create a new Jupyter notebook in the same directory to run your code in it. 
+
+## Data handling
 The very first step would be to download [data](https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=6614) as `STATA` files. The format choice was primarily based on possibility to work with people who don't know much `R` or `Python`, and is not critical. Unpack it somewhere (here, it's `~/Work/data/understanding_society`) and use the following code to extract only the columns that are needed and store them in CSV files:
 
 ```python
