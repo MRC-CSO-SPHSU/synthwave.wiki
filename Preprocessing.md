@@ -9,8 +9,7 @@ The recommended way to set up a working environment and get it running is to clo
 The very first step would be to download [data](https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=6614) as `STATA` files. The format choice was primarily based on possibility to work with people who don't know much `R` or `Python`, and is not critical. Unpack it somewhere (here, it's `~/Work/data/understanding_society`) and use the following code to extract only the columns that are needed and store them in CSV files:
 
 ```python
-from synthwave.utils.uk.understanding_society import convert_stata_csv, merge_usoc_data
-from synthwave.utils.uk.preprocessing import process_households
+from synthwave.utils.uk.understanding_society import preprocess_usoc_data
 
 DATA_PATH = "~/Work/data/"
 
