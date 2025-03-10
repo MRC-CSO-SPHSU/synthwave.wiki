@@ -13,7 +13,13 @@ from synthwave.utils.uk.understanding_society import preprocess_usoc_data
 
 DATA_PATH = "~/Work/data/"
 
-preprocess_usoc_data(DATA_PATH)
+preprocess_usoc_data(DATA_PATH, , skip_conversion=False)
+```
+
+The conversion is typically done only once as most of the changes happen in the actual pre-processing code, so you can do subsequent runs with the `True` flag:
+
+```
+preprocess_usoc_data(DATA_PATH, , skip_conversion=True)
 ```
 
 Now, there is a new directory called `synthwave` in your data folder, with the sub-directory `md` containing `*.pickle` files with raw but human-readable individual and household data subsets. This is done to avoid data extraction every time there is a change in the pre-processing procedure. The final, non-imputed data is stored in your `synthwave` directory as `*.parquet` files with the following names: `adults_non_imputed_middle_fidelity`, `children_non_imputed_middle_fidelity`, `households_non_imputed_middle_fidelity`. 
