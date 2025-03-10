@@ -18,7 +18,7 @@ preprocess_usoc_data(DATA_PATH, , skip_conversion=False)
 
 The conversion is typically done only once as most of the changes happen in the actual pre-processing code, so you can do subsequent runs with the `True` flag:
 
-```
+```python
 preprocess_usoc_data(DATA_PATH, , skip_conversion=True)
 ```
 
