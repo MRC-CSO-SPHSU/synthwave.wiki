@@ -1,1 +1,1 @@
-Welcome to the mortality_module wiki!
+Welcome to the synthwave wiki!
