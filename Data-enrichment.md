@@ -87,16 +87,19 @@ DONOR_COLUMNS = ['indicator_person_sex',
                  ]
 
 # this is not the final version of the code that does full population
-final_data = populate_recipients(_recipients=recipients,
-                                 model=model,
-                                 target_columns=target_columns,
-                                 recipient_columns=RECIPIENT_COLUMNS,
-                                 donor_columns=DONOR_COLUMNS,
-                                 age_map=AGE_BIN_MAP_PL,
-                                 total_iterations=10)
+final_data, _ = populate_recipients(_recipients=recipients,
+                                    model=model,
+                                    target_columns=target_columns,
+                                    recipient_columns=RECIPIENT_COLUMNS,
+                                    donor_columns=DONOR_COLUMNS,
+                                    age_map=AGE_BIN_MAP_PL)
 ```
 
 This approach provides high-fidelity data with high variability but requires sufficient computational resources.
+
+## NOTE
+
+As it is now it is a very lengthy process, very. 
 
 # Equivalency classes
 
